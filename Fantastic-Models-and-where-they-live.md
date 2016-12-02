@@ -1,10 +1,10 @@
-The '**ability**' model is used by the CanCan Gem which is in charge of 
+The '**[ability](https://github.com/acessoajustica/acessoajustica/blob/master/app/models/ability.rb)**' model is used by the CanCan Gem which is in charge of 
 PERMISSIONS. The 'manage' permission is the highest one.
 
-The '**atendimento**' model is by far the most complex and has several
+The '**[atendimento](https://github.com/acessoajustica/acessoajustica/blob/master/app/models/atendimento.rb)**' model is by far the most complex and has several
 interdependencies:
 
-- Binds '**cliente**' and '**estagiario**'.
+- Binds '**[cliente](https://github.com/acessoajustica/acessoajustica/blob/master/app/models/cliente.rb)**' and '**[estagiario](https://github.com/acessoajustica/acessoajustica/blob/master/app/models/estagiario.rb)**'.
 - Has an unique '**atendimento_type**', which is this class' specialization.
 - At this moment, these specializations are not yet implemented.
     - Check ERD Image (link here !!!).
