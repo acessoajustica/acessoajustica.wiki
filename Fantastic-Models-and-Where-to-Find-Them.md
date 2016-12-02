@@ -1,3 +1,5 @@
+If you don't know the reference, stop everything and watch it!
+
 The [Ability](https://github.com/acessoajustica/acessoajustica/blob/master/app/models/ability.rb) model is used by the CanCan Gem which is in charge of 
 PERMISSIONS. The 'manage' permission is the highest one.
 
