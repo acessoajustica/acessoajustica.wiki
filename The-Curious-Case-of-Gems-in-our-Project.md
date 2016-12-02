@@ -1,3 +1,5 @@
+If you don't know the reference, stop everything and [watch it](http://www.imdb.com/title/tt0421715)!
+
 ##[Cucumber](https://github.com/cucumber/cucumber-rails) - 2.0.0
 
 Gem responsible for acceptance tests in the interface. You can find its tests in the "/features" folder.
